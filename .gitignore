@@ -1,0 +1,34 @@
+# Python
+# Byte-code files
+*.pyc
+__pycache__/
+
+# Environments
+.venv
+venv/
+env/
+.env
+# other environment names as needed
+# myenv/
+
+# Editor/OS temporary files
+.DS_Store
+.vscode/ # for Visual Studio Code specific settings
+
+# Project-specific files and directories
+dist/
+build/
+*.egg-info/
+*.whl
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Jupyter Notebook files
+.ipynb_checkpoints
+
+# Specific dependencies / tools
+pip-log.txt
+pip-get.log
+# Black formatter cache
+.black/
